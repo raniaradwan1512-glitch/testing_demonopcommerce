@@ -1,0 +1,36 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Suite">
+    <parameter name="email" value="rania@122w1.com"/>
+    <parameter name="password" value="12345678"/>
+    <parameter name="baseUrl" value="https://demo.nopcommerce.com"/>
+    <parameter name="loginUrl" value="https://demo.nopcommerce.com/login"/>
+    <parameter name="registerUrl" value="https://demo.nopcommerce.com/register"/>
+    <parameter name="firstName" value="rania"/>
+    <parameter name="lastName" value="mohamed"/>
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name= "register Test">
+        <classes>
+            <class name="tests.TestRegisteration"/>
+        </classes>
+    </test>
+
+    <test name="Login Test">
+
+        <classes>
+            <class name="tests.TestLogin"/>
+        </classes>
+    </test>
+
+    <test name="cart Test">
+        <parameter name="quantity" value="1"/>
+        <classes>
+            <class name="tests.TestCart"/>
+        </classes>
+    </test>
+
+</suite>
