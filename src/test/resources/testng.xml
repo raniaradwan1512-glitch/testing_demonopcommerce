@@ -27,7 +27,6 @@
     </test>
 
     <test name="cart Test">
-        <parameter name="quantity" value="1"/>
         <classes>
             <class name="tests.TestCart"/>
         </classes>
