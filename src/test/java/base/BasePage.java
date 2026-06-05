@@ -19,6 +19,10 @@ public class BasePage {
     protected WebDriverWait wait;
     protected Long waitTime;
 
+
+    @FindBy(xpath = "//img[@alt='nopCommerce demo store']")
+    private WebElement logo;
+
     // Constructor
     public BasePage(WebDriver driver) {
         this.driver = driver;
@@ -51,6 +55,10 @@ public class BasePage {
         element.sendKeys(text);
         element.sendKeys(Keys.ENTER);
 //        Thread.sleep(1000);
+    }
+
+    public void refreshPage() {
+        driver.navigate().refresh();
     }
 
     public void refreshPage(WebElement element) {
@@ -91,5 +99,13 @@ public class BasePage {
     public void openUrl(String url) throws InterruptedException {
         driver.get(url);
         Thread.sleep(waitTime);
+        for (int i = 0; i < 3; i++) {
+            if (!isDisplayed(logo)) {
+                refreshPage();
+                Thread.sleep(waitTime);
+            } else {
+                break;
+            }
+        }
     }
 }

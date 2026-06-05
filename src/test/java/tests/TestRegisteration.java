@@ -27,7 +27,7 @@ public class TestRegisteration extends BaseTest {
         registerPage.toRegisterPage();
         registerPage.register( firstName, lastName, email, password);
         if(registerPage.isEmailAlreadyExists()) {
-            registerPage.register( firstName, lastName, "temp"+email, password);
+            registerPage.register( firstName, lastName, System.currentTimeMillis()+email, password);
         }
 
         Assert.assertTrue(

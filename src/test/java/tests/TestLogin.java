@@ -32,7 +32,7 @@ public class TestLogin extends BaseTest {
     public void invalidLoginTest(String loginUrl, String email, String password) throws InterruptedException {
         LoginPage loginPage = new LoginPage(driver);
         loginPage.openUrl(loginUrl);
-        loginPage.login(email+"_", password+"_");
+        loginPage.login(email, password+"_");
         Assert.assertTrue(loginPage.notLoginSuccessful(),
                 "invalid login with invalid data failed"
         );
