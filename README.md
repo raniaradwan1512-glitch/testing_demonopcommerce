@@ -80,7 +80,7 @@ rania_test/
 
 Before running the project, make sure the following are installed:
 
-* **Java JDK 11 or above**
+* **Java JDK 17 or above**
 * **Maven**
 * **Google Chrome Browser**
 * **IntelliJ IDEA / Eclipse**
