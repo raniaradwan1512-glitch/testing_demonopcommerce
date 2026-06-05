@@ -127,7 +127,6 @@ The framework uses TestNG parameters such as:
 * Password
 * First Name
 * Last Name
-* Product Quantity
 
 ### Listener
 
