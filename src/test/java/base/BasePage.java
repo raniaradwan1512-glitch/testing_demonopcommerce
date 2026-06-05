@@ -97,6 +97,10 @@ public class BasePage {
     }
 
     public void openUrl(String url) throws InterruptedException {
+
+        // used .sleep just to wait until the page load and pypass the
+        // human verification, when trying to wait for element to be visible
+        // the human verification catch it.
         driver.get(url);
         Thread.sleep(waitTime);
         for (int i = 0; i < 3; i++) {
